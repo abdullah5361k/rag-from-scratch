@@ -1,0 +1,28 @@
+
+# Dependencies
+node_modules/
+
+# Secrets — NEVER commit this
+.env
+.env.local
+
+# Generated vector store (regenerable via ingest.ts, and can get large)
+store.json
+
+# Transformers.js model cache (in case it lands outside node_modules)
+.cache/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
